@@ -1,0 +1,10 @@
+google-cloud-bigquery
+pandas
+db-dtypes
+python-dotenv
+google-cloud-aiplatform
+google-adk
+markdown
+xhtml2pdf
+matplotlib
+seaborn
